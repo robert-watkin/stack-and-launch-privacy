@@ -1,3 +1,3 @@
-# Stack & Launch Privacy Policy
+# Orbit Space Program Privacy Policy
 
-Public privacy policy page for Stack & Launch (`com.rwsoftware.orbitslingshot`).
+Public privacy policy page for Orbit Space Program (`com.rwsoftware.orbitslingshot`, formerly Stack & Launch).
