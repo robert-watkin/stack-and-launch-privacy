@@ -8,6 +8,7 @@ Orbit Space Program (`com.rwsoftware.orbitslingshot`, formerly Stack & Launch) i
 
 - The game has no accounts, no analytics, no advertising and no tracking.
 - Your save data stays on your device.
+- The core game works fully offline; only optional features use the internet (store purchases, the More Apps list, and crash and feedback emails).
 - The app uses the internet only for Google Play Billing (optional purchases) and to fetch the More Apps list.
 - Send feedback and crash reports are optional. Each one only opens a draft in your own email app. Nothing is sent unless you press send.
 - If you do send one, we receive your email address, your feedback text or the crash report, and (with feedback) the diagnostics in the draft: the app version, your device model and your Android version. These are optional and sent only by you, used only for app functionality (handling your feedback, fixing problems and replying), and never shared.
