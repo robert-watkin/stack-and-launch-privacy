@@ -6,10 +6,11 @@ Orbit Space Program (`com.rwsoftware.orbitslingshot`, formerly Stack & Launch) i
 
 ## Plain summary
 
-- The game does not collect or share any personal data. It has no accounts, no analytics, no advertising and no tracking.
+- The game has no accounts, no analytics, no advertising and no tracking.
 - Your save data stays on your device.
 - The app uses the internet only for Google Play Billing (optional purchases) and to fetch the More Apps list.
 - Send feedback and crash reports are optional. Each one only opens a draft in your own email app. Nothing is sent unless you press send.
+- If you do send one, we receive your email address, your feedback text or the crash report, and (with feedback) the diagnostics in the draft: the app version, your device model and your Android version. These are optional and sent only by you, used only for app functionality (handling your feedback, fixing problems and replying), and never shared.
 
 ## Internet use
 
@@ -51,7 +52,7 @@ If you choose to email us (feedback or a crash report), your email address and w
 
 ## Audience
 
-The game is for players aged 13 and over. It collects nothing from anyone, and every purchase says plainly that it costs real money.
+The game is for players aged 13 and over, and it is not part of Google Play's Designed for Families programme. Every purchase says plainly that it costs real money.
 
 ## Changes
 
